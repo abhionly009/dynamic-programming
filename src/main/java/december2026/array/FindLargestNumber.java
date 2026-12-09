@@ -4,7 +4,7 @@ public class FindLargestNumber {
 
     public static void main(String[] args) {
 
-        int [] arr = {11,20,13,2,7,-25};
+        int [] arr = {-11, -20, -13, -2, -7, -25};
 
         int largest = arr[0];
 

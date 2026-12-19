@@ -19,6 +19,6 @@ public class CheckWhetherStringContainsOnlyDigits {
 
     public static void main(String[] args) {
 
-        System.out.println(checkStringContainsDigitsOnly(""));
+        System.out.println(checkStringContainsDigitsOnly("123"));
     }
 }

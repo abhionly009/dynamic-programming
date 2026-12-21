@@ -7,6 +7,10 @@ public class MainClass {
         PaymentClient paymentClient = new PaymentClient(new NetBankingPayment());
 
         paymentClient.makePayment(1234);
+
+        paymentClient = new PaymentClient(new UPIPayment());
+
+        paymentClient.makePayment(90);
     }
 
 

@@ -13,7 +13,11 @@ public class MySingletonLazy implements Cloneable {
 
     public static MySingletonLazy getInstance(){
         if (INSTANCE == null){
-            INSTANCE = new MySingletonLazy();
+            synchronized (MySingletonLazy.class){
+                if (INSTANCE == null){
+                    INSTANCE = new MySingletonLazy();
+                }
+            }
         }
         return INSTANCE;
     }

@@ -1,4 +1,4 @@
-package main.java.december2026.stream;
+package main.java.december2026.stream.stringProblems;
 
 import java.util.Map;
 import java.util.function.Function;

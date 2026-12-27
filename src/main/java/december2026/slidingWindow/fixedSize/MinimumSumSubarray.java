@@ -9,7 +9,7 @@ public class MinimumSumSubarray {
 
         int sum = 0;
 
-        int minSum =0;
+        int minSum;
 
         for (int i=0;i<k;i++){
 

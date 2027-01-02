@@ -10,7 +10,7 @@ public class SerializeEmployee {
     // comment all of these for testing deserialization once changed anything inside Employee class
     public static void main(String[] args) {
 
-        Employee employee = new Employee(102,"Abhinandan",275000);
+        Employee employee = new Employee(102,"Abhinandan",275000,"IT","ioujk");
 
         try (
             ObjectOutputStream oos = new ObjectOutputStream(
